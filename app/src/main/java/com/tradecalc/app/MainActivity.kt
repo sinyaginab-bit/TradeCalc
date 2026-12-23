@@ -521,7 +521,7 @@ fun TradeCalcApp(ctx: Context) {
                     val planned = candidate!!.totalReward
                     val actual = ex?.let { TradeMath.realizedPnl(editSide,en!!,it,q!!,original.step,original.stepValue,original.commissionOpen,original.commissionClose) }
                     history=history.toMutableList().also { it[editingTradeIndex]=original.copy(
-                        symbol=editSymbol.trim().uppercase(),side=editSide,entry=en,stop=st,take=tk,qty=q,
+                        symbol=editSymbol.trim().uppercase(),side=editSide,entry=en!!,stop=st!!,take=tk!!,qty=q,
                         pnl=planned,exit=ex,actualPnl=actual,closedAt=if(ex==null) null else (original.closedAt ?: System.currentTimeMillis())
                     ) }
                     editingTradeIndex=-1
