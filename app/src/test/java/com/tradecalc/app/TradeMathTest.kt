@@ -9,8 +9,8 @@ class TradeMathTest {
     @Test fun gldrubfLongCalculatesRiskRewardAndBreakEven() {
         val r = TradeMath.calculate("ЛОНГ", 10000.0, 9950.0, 10100.0, 0.1, 0.1, 0.5, 0.5, 300.0)
         assertTrue(r.valid)
-        close(50.0, r.stopTicks)
-        close(100.0, r.takeTicks)
+        close(500.0, r.stopTicks)
+        close(1000.0, r.takeTicks)
         close(51.0, r.riskPerContract)
         close(99.0, r.rewardPerContract)
         close(10001.0, r.breakEvenPrice)
