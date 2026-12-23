@@ -25,7 +25,7 @@ class TradeStatsTest {
         assertEquals(50.0, stats.net, 1e-6)
         assertEquals(75.0, stats.averageWin, 1e-6)
         assertEquals(-50.0, stats.averageLoss, 1e-6)
-        assertEquals(1.25, stats.profitFactor!!, 1e-6)
+        assertEquals(1.5, stats.profitFactor!!, 1e-6)
         assertEquals(2, stats.maxLosingStreak)
         assertEquals(2, stats.bySymbol.size)
         assertEquals(100.0, stats.maxDrawdown, 1e-6)
